@@ -19,7 +19,7 @@ mccabe==0.7.0
 certifi==2026.11.20
 
 pyparsing==3.3.3
-tornado==6.6.1
+tornado==6.6.2
 cssselect==1.6.0
 lxml==6.2.1
 fuzzywuzzy==0.18.0
