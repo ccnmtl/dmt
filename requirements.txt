@@ -48,7 +48,7 @@ wrapt==2.5.2
 
 pylint==4.2.0
 
-astroid==4.4.1
+astroid==4.4.2
 
 six==1.17.0
 python-dateutil==4.0.0
